@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.search_area, .todo_area, .addtask_area {
+    border: 1px solid #ccc;
+    background-color: #fff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px; /* Lekko zaokrąglone rogi */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.search_area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+}
+
+#search_input {
+    flex-grow: 1;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.search_area .delete-btn {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+/* todoitem - pozycje listy */
+
+.todo_item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.todo_item:last-child {
+    border-bottom: none;
+}
+
+/* Wyrównanie i odstępy dla treści zadania */
+.task-content {
+    flex-grow: 1;
+    margin: 0 15px;
+    cursor: pointer;
+    font-size: 1.1em;
+}
+
+.task-date {
+    color: #888;
+    font-size: 0.9em;
+    margin-right: 15px;
+}
+
+/* Przycisk usuwania */
+.todo_item .delete-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.todo_item .delete-btn:hover {
+    opacity: 1;
+}
+
+/* Wyróżnianie szukanej frazy */
+mark {
+    background-color: yellow;
+    color: #333;
+    padding: 1px 2px;
+    border-radius: 2px;
+}
+
+/* addtask area*/
+
+
+.addtask_area {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 15px;
+}
+
+#new_task_text {
+    flex-grow: 1;
+}
+
+#new_task_text, #new_task_date, .save-btn {
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.save-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.save-btn:hover {
+    background-color: #0056b3;
+}
+
+.edit-input, .edit-date {
+    padding: 5px;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    font-size: 1em;
+    box-shadow: 0 0 3px rgba(0, 123, 255, 0.5);
+}
+
+.edit-input {
+    flex-grow: 1;
+    margin: 0 15px;
+}
+
+.edit-date {
+    margin-right: 15px;
+}
